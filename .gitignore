@@ -1,0 +1,34 @@
+# Data, video and model weights: never commit
+/data/
+/outputs/
+/runs/
+*.mp4
+*.mov
+*.mkv
+*.zip
+*.parquet
+*.pt
+*.pth
+*.onnx
+
+# Secrets
+.env
+.env.*
+kaggle.json
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Frontend
+node_modules/
+dist/
+
+# OS / editor
+.DS_Store
+.vscode/
+.claude/
